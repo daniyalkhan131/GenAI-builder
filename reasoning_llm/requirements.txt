@@ -1,0 +1,7 @@
+# Tested with Python 3.10 (conda env `genAI`) on an Apple M2 / 8 GB.
+torch>=2.3
+transformers>=4.53,<5
+accelerate>=1.0
+datasets>=3,<4
+# transformers 4.x breaks with huggingface-hub 1.x, so keep it below 1.0
+huggingface-hub>=0.30,<1.0

@@ -1,1 +1,23 @@
+# OS / Python junk
+.DS_Store
+__pycache__/
+*.pyc
+
+# Model weights (GitHub rejects files over 100 MB)
+*.pth
+llm_from_scratch/saving_loading/gpt2/
+
+# Datasets
 llm_from_scratch/tokenization/data
+llm_from_scratch/data/the-verdict.txt
+llm_from_scratch/llm_finetuning/sms_spam_collection/
+llm_from_scratch/llm_finetuning/instruction-data.json
+llm_from_scratch/llm_finetuning/train.csv
+llm_from_scratch/llm_finetuning/test.csv
+llm_from_scratch/llm_finetuning/validation.csv
+
+# Generated outputs
+llm_from_scratch/decoding_strategy/temperature-plot.pdf
+llm_from_scratch/llm_finetuning/accuracy-plot.pdf
+llm_from_scratch/training/loss-plot.pdf
+reasoning_llm/01_prompting/results/
